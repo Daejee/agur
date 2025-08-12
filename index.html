@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agur Wisdom | Your Trusted Fiduciary</title>
+    <meta name="description" content="Agur Wisdom — 텍사스 기반 RIA. 세금과 투자, 은퇴 설계를 한 번에. Fiduciary 표준으로 충돌 없는 자문." />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#f2f7f6', 100: '#dfecea', 200: '#c0d9d4', 300: '#9ec2ba', 400: '#75a59a',
+                500: '#4b887b', 600: '#3b6e63', 700: '#325a52', 800: '#2a4843', 900: '#203733'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji']
+            },
+            boxShadow: {
+              smooth: '0 10px 30px rgba(0,0,0,0.08)'
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body class="font-sans text-slate-800 bg-slate-50">
+    <!-- Announcement Bar -->
+    <div class="bg-brand-700 text-white text-sm">
+      <div class="max-w-6xl mx-auto px-4 py-2 flex items-center justify-between">
+        <p>Agur Wisdom | Your Trusted Fiduciary — 세금·투자·은퇴 설계</p>
+        <a href="#contact" class="underline decoration-white/40 underline-offset-4">무료 20분 상담 예약</a>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur sticky top-0 z-50 shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="h-9 w-9 rounded-xl bg-brand-600 text-white grid place-items-center shadow-smooth">
+            <span class="font-bold">AW</span>
+          </div>
+          <div>
+            <div class="font-extrabold tracking-tight text-lg">Agur Wisdom</div>
+            <div class="text-xs text-slate-500 -mt-0.5">Your Trusted Fiduciary</div>
+          </div>
+        </a>
+        <nav class="hidden md:flex gap-6 text-sm">
+          <a href="#services" class="hover:text-brand-700">서비스</a>
+          <a href="#process" class="hover:text-brand-700">진행절차</a>
+          <a href="#who" class="hover:text-brand-700">대상고객</a>
+          <a href="#fees" class="hover:text-brand-700">보수체계</a>
+          <a href="#insights" class="hover:text-brand-700">인사이트</a>
+          <a href="#about" class="hover:text-brand-700">소개</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden md:inline-block px-4 py-2 rounded-xl bg-brand-700 text-white shadow-smooth hover:bg-brand-800">상담 예약</a>
+          <button id="openMenu" class="md:hidden inline-flex items-center px-3 py-2 rounded-lg border border-slate-300">메뉴</button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobileNav" class="md:hidden hidden border-t bg-white">
+        <nav class="max-w-6xl mx-auto px-4 py-3 grid gap-2 text-sm">
+          <a href="#services" class="py-2">서비스</a>
+          <a href="#process" class="py-2">진행절차</a>
+          <a href="#who" class="py-2">대상고객</a>
+          <a href="#fees" class="py-2">보수체계</a>
+          <a href="#insights" class="py-2">인사이트</a>
+          <a href="#about" class="py-2">소개</a>
+          <a href="#contact" class="py-2 font-semibold text-brand-700">상담 예약</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(75,136,123,0.12),transparent_40%),radial-gradient(ellipse_at_bottom_left,rgba(32,55,51,0.08),transparent_40%)]"></div>
+      <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 relative">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight leading-tight">세금과 투자, 하나의 전략으로<br class="hidden md:block">은퇴 빈곤을 막는 자문</h1>
+            <p class="mt-5 text-slate-600 text-lg">Agur Wisdom은 <span class="font-semibold">Fiduciary(수탁자 의무)</span> 기준으로 수수료만 받고, 이해상충 없는 자문을 제공합니다. <span class="text-slate-500">(No commissions, no product sales)</span></p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="#contact" class="px-5 py-3 rounded-xl bg-brand-700 text-white shadow-smooth hover:bg-brand-800">무료 20분 상담</a>
+              <a href="#adv" class="px-5 py-3 rounded-xl border border-slate-300 hover:border-brand-600 hover:text-brand-700">Form ADV & 공개자료</a>
+            </div>
+            <div class="mt-6 text-xs text-slate-500">* 과거 성과는 미래 수익을 보장하지 않습니다. Individual results will vary.</div>
+          </div>
+          <div>
+            <div class="bg-white rounded-2xl shadow-smooth p-6 border border-slate-100">
+              <h3 class="font-semibold">빠른 진단 (무료)</h3>
+              <p class="text-sm text-slate-600 mt-1">세금·투자·연금 현황을 10문항으로 간단 점검</p>
+              <form class="mt-4 grid gap-3" name="quick-check" method="POST" data-netlify="true">
+                <input type="hidden" name="form-name" value="quick-check" />
+                <input required name="name" placeholder="이름" class="px-3 py-2 rounded-lg border border-slate-300" />
+                <input required type="email" name="email" placeholder="이메일" class="px-3 py-2 rounded-lg border border-slate-300" />
+                <select name="focus" class="px-3 py-2 rounded-lg border border-slate-300">
+                  <option>은퇴 설계</option>
+                  <option>세금 최적화</option>
+                  <option>투자 정책서(IPS)</option>
+                  <option>상속/증여</option>
+                </select>
+                <button class="px-4 py-2 rounded-xl bg-brand-700 text-white hover:bg-brand-800">결과 받기</button>
+                <p class="text-xs text-slate-500">제출 시 개인정보 처리에 동의한 것으로 간주됩니다.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="py-10">
+      <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="bg-white rounded-xl border p-4 text-center text-sm">Fiduciary Standard</div>
+        <div class="bg-white rounded-xl border p-4 text-center text-sm">Fee-Only Advice</div>
+        <div class="bg-white rounded-xl border p-4 text-center text-sm">Tax + Investment</div>
+        <div class="bg-white rounded-xl border p-4 text-center text-sm">RIA (Texas)</div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">무엇을 제공합니다</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl border bg-slate-50/80">
+            <h3 class="font-semibold">종합 재무진단 & IPS</h3>
+            <p class="mt-2 text-sm text-slate-600">현금흐름·위험수용도·목표를 반영한 투자정책서(IPS) 수립.</p>
+          </div>
+          <div class="p-6 rounded-2xl border bg-slate-50/80">
+            <h3 class="font-semibold">세금 최적화 전략</h3>
+            <p class="mt-2 text-sm text-slate-600">자본이득·배당·Roth 변환·세액공제·세액공제 타이밍 설계.</p>
+          </div>
+          <div class="p-6 rounded-2xl border bg-slate-50/80">
+            <h3 class="font-semibold">은퇴·연금 설계</h3>
+            <p class="mt-2 text-sm text-slate-600">사회보장 최적 수령, Monte Carlo 기반 인출전략.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">진행 절차</h2>
+        <ol class="mt-8 grid md:grid-cols-4 gap-6 text-sm">
+          <li class="bg-white border rounded-2xl p-5"><span class="text-xs text-slate-500">01</span><br><span class="font-semibold">인트로 콜 (20분)</span><p class="mt-2 text-slate-600">필요·목표 파악</p></li>
+          <li class="bg-white border rounded-2xl p-5"><span class="text-xs text-slate-500">02</span><br><span class="font-semibold">데이터 수집</span><p class="mt-2 text-slate-600">문서·계좌 연결(필요시)</p></li>
+          <li class="bg-white border rounded-2xl p-5"><span class="text-xs text-slate-500">03</span><br><span class="font-semibold">설계 제안</span><p class="mt-2 text-slate-600">세금·투자 초안 공유</p></li>
+          <li class="bg-white border rounded-2xl p-5"><span class="text-xs text-slate-500">04</span><br><span class="font-semibold">실행 & 점검</span><p class="mt-2 text-slate-600">분기 점검·연간 리뷰</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Who We Serve -->
+    <section id="who" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">이런 분께 적합합니다</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="border rounded-2xl p-6">
+            <h3 class="font-semibold">한인 커뮤니티 가정</h3>
+            <p class="mt-2 text-sm text-slate-600">미국 세법과 한국 자산 연계 이슈를 함께 보는 자문.</p>
+          </div>
+          <div class="border rounded-2xl p-6">
+            <h3 class="font-semibold">중·후반 커리어</h3>
+            <p class="mt-2 text-sm text-slate-600">RSU/ISO, 고소득·AMT, 절세형 포트폴리오 설계.</p>
+          </div>
+          <div class="border rounded-2xl p-6">
+            <h3 class="font-semibold">프리·리타이어</h3>
+            <p class="mt-2 text-sm text-slate-600">연금 개시 시점·세금구간 관리·의료비 리스크 헤지.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fees -->
+    <section id="fees" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">보수 체계 (예시)</h2>
+        <div class="mt-6 overflow-hidden rounded-2xl border">
+          <table class="w-full text-sm">
+            <thead class="bg-slate-100 text-slate-700">
+              <tr>
+                <th class="text-left p-3">서비스</th>
+                <th class="text-left p-3">내용</th>
+                <th class="text-left p-3">수수료</th>
+              </tr>
+            </thead>
+            <tbody class="bg-white">
+              <tr class="border-t">
+                <td class="p-3 font-medium">종합 설계 패키지</td>
+                <td class="p-3">세금·투자·은퇴 통합 설계(초안+실행안)</td>
+                <td class="p-3">$1,500~ (복잡도에 따라)</td>
+              </tr>
+              <tr class="border-t">
+                <td class="p-3 font-medium">연간 자문(리테이너)</td>
+                <td class="p-3">분기미팅·세금전략 업데이트·포트폴리오 리뷰</td>
+                <td class="p-3">월 $200~ 또는 AUM 0.50%~ (택1)</td>
+              </tr>
+              <tr class="border-t">
+                <td class="p-3 font-medium">기업·플랜 컨설팅</td>
+                <td class="p-3">401(k)/Cash Balance, TPA 협업</td>
+                <td class="p-3">프로젝트 기준 커스텀</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-slate-500 mt-2">* 위 금액은 예시이며 고객 상황에 따라 합의됩니다. * 수수료만(Fee-Only), 커미션 없음.</p>
+      </div>
+    </section>
+
+    <!-- Insights / Blog -->
+    <section id="insights" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">인사이트</h2>
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <article class="border rounded-2xl p-5 bg-slate-50/60">
+            <h3 class="font-semibold">은퇴 빈곤을 막는 10가지 원칙</h3>
+            <p class="text-sm text-slate-600 mt-2">Index Card Rules를 ‘빈곤 방지’ 관점으로 재해석.</p>
+            <a href="#" class="inline-block mt-3 text-brand-700">읽기</a>
+          </article>
+          <article class="border rounded-2xl p-5 bg-slate-50/60">
+            <h3 class="font-semibold">세금·투자 원페이지 체크리스트</h3>
+            <p class="text-sm text-slate-600 mt-2">연말·연초 필수 점검 12항목.</p>
+            <a href="#" class="inline-block mt-3 text-brand-700">읽기</a>
+          </article>
+          <article class="border rounded-2xl p-5 bg-slate-50/60">
+            <h3 class="font-semibold">사회보장 최적 수령 전략</h3>
+            <p class="text-sm text-slate-600 mt-2">세금구간과 IRMAA까지 함께 고려.</p>
+            <a href="#" class="inline-block mt-3 text-brand-700">읽기</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-16">
+      <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">왜 Agur Wisdom 인가</h2>
+          <ul class="mt-6 space-y-3 text-sm text-slate-700">
+            <li>• Fiduciary로서 항상 고객의 최선의 이익을 우선합니다.</li>
+            <li>• 세무(Enrolled Agent) + 투자(RIA) 통합 관점으로 한 번에 설계.</li>
+            <li>• 복잡한 제품 판매 없이, 단순하고 투명한 수수료 구조.</li>
+          </ul>
+          <div class="mt-6 text-sm text-slate-600">신명기 30:20의 지혜처럼, ‘오래 살고 번성’하도록 돕는 실천적 재무 설계.</div>
+        </div>
+        <div class="bg-white border rounded-2xl p-6 shadow-smooth">
+          <h3 class="font-semibold">자문가 소개</h3>
+          <p class="text-sm text-slate-600 mt-2">지대현, RIA / EA. LG전자·한화 IR, 교보생명 재무 경험. 한·미 시장 연결형 자문.</p>
+          <dl class="mt-4 grid grid-cols-2 gap-3 text-sm">
+            <div>
+              <dt class="text-slate-500">자격</dt>
+              <dd class="font-medium">Series 65(통과), Enrolled Agent</dd>
+            </div>
+            <div>
+              <dt class="text-slate-500">지역</dt>
+              <dd class="font-medium">Dallas–Fort Worth, TX (원격 가능)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compliance / ADV -->
+    <section id="adv" class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">공개 자료 & 컴플라이언스</h2>
+        <ul class="mt-6 space-y-3 text-sm text-slate-700">
+          <li>• Form ADV Part 2A/2B 브로셔 (요청 시 이메일 발송 또는 다운로드 제공)</li>
+          <li>• 프라이버시 정책(SEC Reg S-P 준수)</li>
+          <li>• 마케팅 규정(SEC Rule 206(4)-1) 준수: 보장·과대광고 금지, 관련 공시 포함</li>
+        </ul>
+        <div class="mt-6 flex gap-3">
+          <a href="#" class="px-4 py-2 rounded-xl border border-slate-300">ADV 2A (PDF)</a>
+          <a href="#" class="px-4 py-2 rounded-xl border border-slate-300">ADV 2B (PDF)</a>
+          <a href="#" class="px-4 py-2 rounded-xl border border-slate-300">Privacy Policy</a>
+        </div>
+        <p class="text-xs text-slate-500 mt-2">투자는 원금 손실을 포함한 위험을 내포합니다. 개별 자문 계약 및 브로셔를 참고하십시오.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-10">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">20분 인트로 콜을 예약하세요</h2>
+            <p class="mt-3 text-slate-600">필요·목표·예산을 함께 점검하고 적합성을 판단합니다.</p>
+            <ul class="mt-6 space-y-2 text-sm text-slate-700">
+              <li>• Zoom 또는 전화</li>
+              <li>• 비용: 무료</li>
+              <li>• 준비물: 최근 세금신고서(선택), 계좌 개요</li>
+            </ul>
+          </div>
+          <div class="bg-white border rounded-2xl p-6 shadow-smooth">
+            <form name="contact" method="POST" data-netlify="true" class="grid gap-3">
+              <input type="hidden" name="form-name" value="contact" />
+              <input required name="name" placeholder="이름" class="px-3 py-2 rounded-lg border border-slate-300" />
+              <input required type="email" name="email" placeholder="이메일" class="px-3 py-2 rounded-lg border border-slate-300" />
+              <input name="phone" placeholder="전화번호 (선택)" class="px-3 py-2 rounded-lg border border-slate-300" />
+              <textarea name="message" rows="4" placeholder="간단한 상담 목적" class="px-3 py-2 rounded-lg border border-slate-300"></textarea>
+              <button class="px-4 py-2 rounded-xl bg-brand-700 text-white hover:bg-brand-800">보내기</button>
+              <p class="text-xs text-slate-500">제출 시 개인정보 처리에 동의한 것으로 간주됩니다.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-200">
+      <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-4 gap-8 text-sm">
+        <div>
+          <div class="font-extrabold text-white">Agur Wisdom</div>
+          <div class="text-slate-400">Your Trusted Fiduciary</div>
+          <p class="mt-3 text-slate-400">Dallas–Fort Worth, TX<br/>서비스 지역: 전미 원격</p>
+        </div>
+        <div>
+          <div class="font-semibold">바로가기</div>
+          <ul class="mt-3 space-y-2">
+            <li><a href="#services" class="hover:underline">서비스</a></li>
+            <li><a href="#fees" class="hover:underline">보수체계</a></li>
+            <li><a href="#adv" class="hover:underline">공개자료</a></li>
+            <li><a href="#insights" class="hover:underline">인사이트</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-semibold">정책</div>
+          <ul class="mt-3 space-y-2">
+            <li><a href="#" class="hover:underline">프라이버시 정책</a></li>
+            <li><a href="#" class="hover:underline">이용 약관</a></li>
+            <li class="text-slate-500">© <span id="year"></span> Agur Wisdom LLC</li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-semibold">연락처</div>
+          <p class="mt-3 text-slate-400">이메일: info@agurwisdom.com<br/>전화: (000) 000-0000</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cookie Banner (simple) -->
+    <div id="cookie" class="fixed bottom-4 inset-x-0 px-4 hidden">
+      <div class="max-w-6xl mx-auto p-4 rounded-xl bg-white border shadow-smooth flex flex-col md:flex-row gap-3 items-start md:items-center justify-between">
+        <p class="text-sm text-slate-600">본 사이트는 기본 분석을 위해 쿠키를 사용할 수 있습니다. 계속 이용 시 동의로 간주됩니다.</p>
+        <div class="flex gap-2">
+          <button id="acceptCookie" class="px-4 py-2 rounded-lg bg-brand-700 text-white">확인</button>
+          <a href="#" class="px-4 py-2 rounded-lg border">자세히</a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Mobile nav toggle
+      document.getElementById('openMenu').addEventListener('click', () => {
+        document.getElementById('mobileNav').classList.toggle('hidden');
+      });
+      // Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+      // Cookie banner
+      const cookieKey = 'aw_cookie_ok_v1';
+      if (!localStorage.getItem(cookieKey)) {
+        document.getElementById('cookie').classList.remove('hidden');
+      }
+      document.getElementById('acceptCookie').addEventListener('click', () => {
+        localStorage.setItem(cookieKey, '1');
+        document.getElementById('cookie').classList.add('hidden');
+      });
+    </script>
+  </body>
+</html>
